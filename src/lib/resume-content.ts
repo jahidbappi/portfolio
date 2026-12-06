@@ -109,6 +109,7 @@ export const resumeProjects: ResumeProject[] = [
     name: 'TalentBridge Selenium Test Automation',
     tech: 'Software Quality and Testing',
     bullets: ['Automated 15 job portal test cases with Python/Selenium; documented a reproducible search defect.'],
+    link: 'https://github.com/jahidbappi/talentbridge-selenium-tests',
   },
   {
     name: 'Project Management Web Application',

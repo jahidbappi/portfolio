@@ -212,6 +212,7 @@ export const projects: ProjectCaseStudy[] = [
     solution: 'Automated 15 job-portal test cases with Python and Selenium and documented a reproducible search defect.',
     impact: 'Software Quality and Testing course project.',
     tech: ['Python', 'Selenium'],
+    github: 'https://github.com/jahidbappi/talentbridge-selenium-tests',
     image: '/assets/projects/kiln.png',
     imageAlt: 'TalentBridge Selenium tests',
   },
