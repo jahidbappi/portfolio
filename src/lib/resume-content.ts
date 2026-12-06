@@ -3,6 +3,8 @@ import { certifications, site } from './data';
 export const resumeMeta = {
   fileName: 'Md_Jahidul_Islam_CV.pdf',
   portfolioUrl: 'https://jahidbappi.vercel.app',
+  /** Public Google Drive folder with the current CV (anyone with the link can view). */
+  driveUrl: 'https://drive.google.com/drive/folders/1LGju9LXFnyOCrsplIF7iKeym8g0L4aWG',
 };
 
 export type ResumeExperience = {

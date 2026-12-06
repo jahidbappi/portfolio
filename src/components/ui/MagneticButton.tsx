@@ -11,9 +11,11 @@ type Props = {
   onClick?: () => void;
   variant?: 'primary' | 'secondary' | 'ghost';
   size?: 'md' | 'lg';
+  /** Open the link in a new tab. */
+  external?: boolean;
 };
 
-export function MagneticButton({ children, className = '', href, onClick, variant = 'primary', size = 'md' }: Props) {
+export function MagneticButton({ children, className = '', href, onClick, variant = 'primary', size = 'md', external = false }: Props) {
   const ref = useRef<HTMLAnchorElement & HTMLButtonElement>(null);
   const x = useMotionValue(0);
   const y = useMotionValue(0);
@@ -53,6 +55,8 @@ export function MagneticButton({ children, className = '', href, onClick, varian
       <motion.a
         ref={ref}
         href={href}
+        target={external ? '_blank' : undefined}
+        rel={external ? 'noopener noreferrer' : undefined}
         style={style}
         className={cls}
         onMouseMove={handleMove}

@@ -13,6 +13,7 @@ import {
   resumeActivities,
 } from '@/lib/resume-content';
 import { DownloadResumeButton } from '@/components/ui/DownloadResumeButton';
+import { MagneticButton } from '@/components/ui/MagneticButton';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import './resume.css';
 
@@ -29,6 +30,7 @@ function ContactLine() {
     { text: github, href: `https://${github}` },
     { text: linkedin, href: `https://${linkedin}` },
     { text: portfolio, href: resumeMeta.portfolioUrl },
+    { text: 'Resume on Google Drive', href: resumeMeta.driveUrl },
   ];
 
   return (
@@ -56,8 +58,11 @@ export default function ResumePage() {
         <Link href="/" className="resume-back">
           ← Back to portfolio
         </Link>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center justify-end gap-2">
           <ThemeToggle />
+          <MagneticButton href={resumeMeta.driveUrl} external variant="primary" size="md">
+            View on Google Drive
+          </MagneticButton>
           <DownloadResumeButton size="md" />
         </div>
       </div>
