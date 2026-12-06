@@ -17,6 +17,7 @@ import {
   resumeSummary,
   resumeResearch,
   resumeActivities,
+  resumeMeta,
 } from '@/lib/resume-content';
 
 const ink = '#1a1a1a';
@@ -206,6 +207,7 @@ function ContactLine() {
     { text: github, href: `https://${github}` },
     { text: linkedin, href: `https://${linkedin}` },
     { text: portfolio, href: `https://${portfolio}` },
+    { text: 'Resume on Google Drive', href: resumeMeta.driveUrl },
   ];
 
   return (
