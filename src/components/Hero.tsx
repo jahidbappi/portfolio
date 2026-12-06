@@ -60,7 +60,7 @@ export function Hero({ stats }: { stats: HeroGitHubStats }) {
               <MagneticButton href="#work" size="lg">
                 View projects
               </MagneticButton>
-              <MagneticButton href={site.resumeUrl} variant="secondary" size="lg">
+              <MagneticButton href={site.resumeUrl} external variant="secondary" size="lg">
                 View resume
               </MagneticButton>
             </motion.div>
