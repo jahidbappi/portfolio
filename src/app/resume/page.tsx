@@ -9,6 +9,8 @@ import {
   resumeProjects,
   resumeSkills,
   resumeSummary,
+  resumeResearch,
+  resumeActivities,
 } from '@/lib/resume-content';
 import { DownloadResumeButton } from '@/components/ui/DownloadResumeButton';
 import { ThemeToggle } from '@/components/ThemeToggle';
@@ -68,8 +70,33 @@ export default function ResumePage() {
         </header>
 
         <section>
-          <h2>Professional Summary</h2>
+          <h2>Career Objective</h2>
           <p className="resume-summary">{resumeSummary}</p>
+        </section>
+
+        <section>
+          <h2>Research Paper</h2>
+          {resumeResearch.map((paper) => (
+            <div key={paper.title} className="resume-entry">
+              <div className="resume-entry-head">
+                <h3>
+                  {paper.link ? (
+                    <a href={paper.link} className="resume-project-link">
+                      {paper.title}
+                    </a>
+                  ) : (
+                    paper.title
+                  )}
+                </h3>
+              </div>
+              <p className="resume-subtext">
+                {paper.role} | {paper.venue}
+              </p>
+              <ul className="resume-bullets">
+                <li>{paper.detail}</li>
+              </ul>
+            </div>
+          ))}
         </section>
 
         <section>
@@ -147,6 +174,11 @@ export default function ResumePage() {
               ) : null}
             </div>
           ))}
+        </section>
+
+        <section>
+          <h2>Activities</h2>
+          <p className="resume-summary">{resumeActivities.join(' | ')}</p>
         </section>
 
         <section>
