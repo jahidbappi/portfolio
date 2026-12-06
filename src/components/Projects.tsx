@@ -87,8 +87,8 @@ export function Projects() {
       <div className="container-main">
         <SectionHeader
           label="Selected work"
-          title="Case studies, not card grids"
-          description="Each project is documented as a product decision — the constraint, the build, and the outcome."
+          title="Things I have built"
+          description="Work at Vibeflow Tech, client sites, research and course projects. Each entry says what I did myself."
         />
 
         <Reveal className="mt-8 md:mt-10">

@@ -10,8 +10,8 @@ export function About() {
       <div className="container-main">
         <SectionHeader
           label="About"
-          title="Builder mindset. Product discipline."
-          description="I approach engineering as product work — clarity of problem, restraint in solution, precision in execution."
+          title="Full-stack, UI first."
+          description="I build web and mobile products end to end, and I care most about the part people actually touch."
         />
 
         <Stagger className="mt-8 grid gap-3 md:mt-10 md:grid-cols-6">

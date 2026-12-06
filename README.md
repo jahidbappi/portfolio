@@ -1,6 +1,6 @@
 # Jahid Bappi — Portfolio
 
-Premium SaaS-style portfolio built with Next.js, Tailwind CSS, and Framer Motion.
+Portfolio of Md. Jahidul Islam (Jahid Bappi), full-stack developer. Built with Next.js, Tailwind CSS and Framer Motion.
 
 **Live:** [jahidbappi.vercel.app](https://jahidbappi.vercel.app)
 

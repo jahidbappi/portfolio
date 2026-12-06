@@ -15,6 +15,8 @@ import {
   resumeProjects,
   resumeSkills,
   resumeSummary,
+  resumeResearch,
+  resumeActivities,
 } from '@/lib/resume-content';
 
 const ink = '#1a1a1a';
@@ -237,8 +239,21 @@ export function ResumePdfDocument() {
         </View>
 
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>Professional Summary</Text>
+          <Text style={styles.sectionTitle}>Career Objective</Text>
           <Text style={styles.summary}>{resumeSummary}</Text>
+        </View>
+
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Research Paper</Text>
+          {resumeResearch.map((paper) => (
+            <View key={paper.title} style={styles.entry}>
+              <Text style={styles.projectName}>{paper.title}</Text>
+              <Text style={styles.eduInstitution}>
+                {paper.role} | {paper.venue}
+              </Text>
+              <Bullets items={[paper.detail]} />
+            </View>
+          ))}
         </View>
 
         <View style={styles.section}>
@@ -292,6 +307,11 @@ export function ResumePdfDocument() {
               {edu.bullets ? <Bullets items={edu.bullets} /> : null}
             </View>
           ))}
+        </View>
+
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Activities</Text>
+          <Text style={styles.summary}>{resumeActivities.join(' | ')}</Text>
         </View>
 
         <View style={styles.section}>

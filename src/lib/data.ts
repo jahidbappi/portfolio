@@ -1,10 +1,10 @@
 export const site = {
   name: 'Jahid Bappi',
   fullName: 'Md. Jahidul Islam',
-  title: 'Full Stack Software Developer',
+  title: 'Full-Stack Developer',
   tagline: 'Problem first. Code second.',
   description:
-    'Full-stack engineer based in Bangladesh — web applications, AI integrations, and 50+ Android apps and games on Google Play.',
+    'Lead Developer at Vibeflow Tech. I build responsive React interfaces and Node.js APIs, and with my team I maintain 100+ Android apps and games on Google Play.',
   githubUsername: 'jahidbappi',
   profileImage: '/assets/profile.jpg',
   resumeUrl: '/resume',
@@ -14,68 +14,60 @@ export const site = {
     email: 'jahidcric2000@gmail.com',
     medium: 'https://medium.com/@jahidcric2000',
     twitter: 'https://twitter.com/jahidbappi_',
-    location: 'Bangladesh',
+    location: 'Dhaka, Bangladesh',
   },
-  focus: ['PyTorch', 'AWS Certification', 'Microservices'],
-  availability: 'Open to full-time & contract roles',
+  availability: 'Open to full-time software engineering roles',
 };
 
 /** Static display values for hero GitHub metrics (portfolio-facing). */
 export const heroGitHubStats = {
-  repos: '15+',
+  repos: '20+',
   stars: '0',
 } as const;
-
-export const heroStats = [
-  { value: heroGitHubStats.repos, label: 'Open-source repos' },
-  { value: '50+', label: 'Apps & games on Google Play' },
-  { value: '5+', label: 'Live web products' },
-  { value: '4', label: 'Certifications' },
-];
 
 export const aboutBento = [
   {
     id: 'who',
     index: '01',
     title: 'Who I am',
-    body: 'Full-stack engineer from Bangladesh. I design systems that survive contact with real users — not demo-day prototypes.',
+    body: 'Full-stack developer from Dhaka and Lead Developer at Vibeflow Tech. UI is my strongest area: I like interfaces that are clear, responsive and accessible.',
     span: 'md:col-span-4',
     featured: true,
   },
   {
     id: 'mission',
     index: '02',
-    title: 'Current mission',
-    body: 'Ship products that combine clean engineering, thoughtful UX, and measurable business impact.',
+    title: 'What I want next',
+    body: 'A full-stack software engineering role where I can build accessible features, test them thoroughly and maintain them after release.',
     span: 'md:col-span-2',
   },
   {
     id: 'stack',
     index: '03',
     title: 'Core stack',
-    body: 'React, Node.js, TypeScript, Python, PostgreSQL, and production deployment on Vercel & AWS.',
+    body: 'React, Next.js, TypeScript, Node.js, NestJS, Supabase and MySQL, deployed on Vercel.',
     span: 'md:col-span-2',
   },
   {
-    id: 'learning',
+    id: 'education',
     index: '04',
-    title: 'Learning journey',
-    body: 'Computer science foundations → full-stack web → AI/ML integrations → mobile at scale on Google Play.',
+    title: 'Education',
+    body: 'B.Sc. in Computer Science and Engineering at AIUB. Coursework complete, internship remaining, graduating Spring 2027.',
     span: 'md:col-span-2',
   },
   {
     id: 'ai',
     index: '05',
-    title: 'AI interests',
-    body: "LLM-powered dev tools, code review automation, and practical ML pipelines that ship — not research for research's sake.",
-    span: 'md:col-span-3',
+    title: 'AI & research',
+    body: 'Co-developed AgentDeck, a workspace for AI coding agents, and co-authored a fraud-detection paper accepted at ICRPSET 2026, where I worked on model selection and methodology.',
+    span: 'md:col-span-2',
   },
   {
     id: 'mobile',
     index: '06',
     title: 'Mobile development',
-    body: '50+ published Android apps and games across business and utilities — React Native and Expo, privacy-first architecture, apps & games in production on Google Play.',
-    span: 'md:col-span-3',
+    body: 'Since July 2025, my team and I have built and maintained 100+ Android apps and games on Google Play. I test and upload releases, build React Native and Expo apps, and develop iOS games.',
+    span: 'md:col-span-6',
   },
 ];
 
@@ -84,38 +76,38 @@ export const skillGroups = [
     id: 'frontend',
     label: 'Frontend',
     summary: 'Interfaces & interaction',
-    skills: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'HTML & CSS'],
+    skills: ['React', 'Next.js', 'Vite', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'HTML5 & CSS3', 'Accessibility'],
   },
   {
     id: 'backend',
     label: 'Backend',
     summary: 'APIs & data layers',
-    skills: ['Node.js', 'Python', 'Django', 'Flask', 'REST APIs', 'PostgreSQL', 'MySQL', 'MongoDB'],
+    skills: ['Node.js', 'Express.js', 'NestJS', 'REST APIs', 'Supabase', 'MySQL', 'C#'],
   },
   {
     id: 'mobile',
     label: 'Mobile',
-    summary: 'Android production',
-    skills: ['Android', 'React Native', 'Expo', 'Google Play', 'Privacy-first UX', 'Offline-first'],
+    summary: 'Apps & games',
+    skills: ['React Native', 'Expo', 'Android', 'iOS', 'Google Play Console'],
   },
   {
     id: 'ai',
-    label: 'AI',
-    summary: 'ML & LLM systems',
-    skills: ['PyTorch', 'TensorFlow', 'scikit-learn', 'LLM integrations', 'Pandas', 'NumPy'],
+    label: 'AI & Data',
+    summary: 'ML & LLM work',
+    skills: ['LLMs', 'Neural network fundamentals', 'Python', 'NumPy', 'pandas', 'scikit-learn', 'XGBoost'],
   },
   {
     id: 'tools',
-    label: 'Tools',
-    summary: 'Delivery & ops',
-    skills: ['Git', 'Docker', 'AWS', 'Vercel', 'Cursor', 'Postman', 'Android Studio'],
+    label: 'Testing & Tools',
+    summary: 'Quality & delivery',
+    skills: ['Selenium (Python)', 'GitHub', 'Vercel', 'Microsoft Excel', 'Odoo', 'Trello'],
   },
 ];
 
 export type ProjectCaseStudy = {
   slug: string;
   name: string;
-  category: 'web' | 'ai' | 'mobile';
+  category: 'web' | 'ai' | 'mobile' | 'research' | 'testing';
   featured?: boolean;
   problem: string;
   solution: string;
@@ -129,115 +121,137 @@ export type ProjectCaseStudy = {
 };
 
 export const featuredProject: ProjectCaseStudy = {
-  slug: 'kiln-ml',
-  name: 'Kiln',
+  slug: 'agentdeck',
+  name: 'AgentDeck',
   category: 'ai',
   featured: true,
   problem:
-    'ML engineers lack a single reproducible harness to compare classical and deep models across tabular, vision, and detection tasks on real public data.',
+    'Developers running several AI coding agents at once lose track of which agent is working, idle or waiting for them.',
   solution:
-    'Built a unified benchmark platform — typed Python CLI, 4 evaluation tracks, committed leaderboards, Colab GPU workflows, and a live Next.js results site.',
+    'Co-developed AgentDeck at Vibeflow Tech, a workspace for managing AI coding agents. I worked on the interface, AI usage features, notes, multi-account collaboration and remote control from a phone.',
   impact:
-    '20+ models benchmarked across sklearn, Keras, and YOLO with documented methodology and one-command reproducibility (seed=42).',
-  tech: ['Python', 'scikit-learn', 'Keras', 'YOLO', 'Next.js'],
-  github: 'https://github.com/jahidbappi/kiln-ml',
-  live: 'https://kiln-ml.vercel.app',
-  image: '/assets/projects/kiln.png',
-  imageAlt: 'Kiln ML benchmark leaderboards dashboard',
+    'Presented at the Bangladesh AI Business Summit 2026. Available for Windows, macOS and Linux, with an Android remote app.',
+  tech: ['React', 'TypeScript', 'Node.js', 'AI agents'],
+  live: 'https://vibeflow.tech/agentdeck',
+  image: '/assets/projects/agentdeck.jpg',
+  imageAlt: 'AgentDeck landing page on vibeflow.tech',
 };
 
 export const projects: ProjectCaseStudy[] = [
   featuredProject,
   {
+    slug: 'fraud-detection-research',
+    name: 'Leakage-Aware Fraud Detection (ICRPSET 2026)',
+    category: 'research',
+    problem: 'Many fraud-detection results look strong because future transactions leak into training.',
+    solution:
+      'Co-authored a leakage-aware two-stage framework for temporal and graph-based credit card fraud detection. My part was model selection and methodology; we evaluated a LightGBM/XGBoost cascade chronologically on 555,719 held-out test transactions.',
+    impact: 'Accepted at ICRPSET 2026, University of Rajshahi.',
+    tech: ['Python', 'LightGBM', 'XGBoost', 'Research'],
+    github: 'https://github.com/jahidbappi/leakage-aware-credit-card-fraud-detection',
+    image: '/assets/projects/kiln.png',
+    imageAlt: 'Fraud detection research',
+  },
+  {
+    slug: 'dhaka-wholesale',
+    name: 'Dhaka Wholesale',
+    category: 'web',
+    problem: 'A wholesale store needed an online storefront customers can search and order from.',
+    solution:
+      "Contributed to Dhaka Wholesale's Next.js storefront and NestJS REST API, including search, categories, product pages and cart workflows.",
+    impact: 'Live e-commerce platform at dhakawholesale.com.',
+    tech: ['Next.js', 'NestJS', 'REST API'],
+    live: 'https://dhakawholesale.com/',
+    image: '/assets/projects/dhaka-wholesale.jpg',
+    imageAlt: 'Dhaka Wholesale storefront',
+  },
+  {
+    slug: 'motohub-bd',
+    name: 'MotoHub BD',
+    category: 'web',
+    problem: 'A motorcycle business needed its website kept current.',
+    solution: "Maintain MotoHub BD's website and deploy production updates on Vercel.",
+    impact: 'Live client site.',
+    tech: ['Web', 'Vercel'],
+    live: 'https://motohub-bd.vercel.app/',
+    image: '/assets/projects/motohub.jpg',
+    imageAlt: 'MotoHub BD website',
+  },
+  {
+    slug: 'vibeflow',
+    name: 'VibeFlow Software Listings',
+    category: 'web',
+    problem: 'Vibeflow Tech needed a place to list and sell its software products.',
+    solution:
+      'Built responsive React interfaces and Node.js APIs for software listings and catalog management.',
+    impact: 'Live at vibeflow.tech.',
+    tech: ['React', 'Node.js', 'Vercel'],
+    github: 'https://github.com/jahidbappi/VibeFlow',
+    live: 'https://vibeflow.tech',
+    image: '/assets/projects/vibeflow.png',
+    imageAlt: 'VibeFlow website',
+  },
+  {
+    slug: 'sms-spam',
+    name: 'SMS Spam Classification',
+    category: 'ai',
+    problem: 'Spam filters need fair comparisons between text features and models.',
+    solution:
+      'In a team NLP study, compared 14 model configurations using text features and word embeddings, with macro-F1 evaluation.',
+    impact: 'Reproducible notebooks with validation-based model selection and error analysis.',
+    tech: ['Python', 'scikit-learn', 'NLP'],
+    github: 'https://github.com/jahidbappi/sms-spam-classification',
+    image: '/assets/projects/kiln.png',
+    imageAlt: 'SMS spam classification study',
+  },
+  {
+    slug: 'talentbridge',
+    name: 'TalentBridge Test Automation',
+    category: 'testing',
+    problem: 'A job portal needed repeatable checks of its main user flows.',
+    solution: 'Automated 15 job-portal test cases with Python and Selenium and documented a reproducible search defect.',
+    impact: 'Software Quality and Testing course project.',
+    tech: ['Python', 'Selenium'],
+    image: '/assets/projects/kiln.png',
+    imageAlt: 'TalentBridge Selenium tests',
+  },
+  {
+    slug: 'project-management-app',
+    name: 'Project Management Web App',
+    category: 'web',
+    problem: 'A team project needed a working project-management tool.',
+    solution: 'Contributed to a PHP/MySQL team app with authentication, workspaces and a Kanban board.',
+    impact: 'Web Technologies course project.',
+    tech: ['PHP', 'MySQL', 'JavaScript'],
+    github: 'https://github.com/jahidbappi/Web-Technologies-Project_Group-08',
+    image: '/assets/projects/kiln.png',
+    imageAlt: 'Project management web app',
+  },
+  {
+    slug: 'kiln-ml',
+    name: 'Kiln',
+    category: 'ai',
+    problem: 'Comparing classical and deep models fairly needs one reproducible harness.',
+    solution: 'Personal ML benchmark platform: a Python CLI, evaluation tracks for sklearn, Keras and YOLO models, and a Next.js results site.',
+    impact: 'Live leaderboards at kiln-ml.vercel.app.',
+    tech: ['Python', 'scikit-learn', 'Keras', 'YOLO', 'Next.js'],
+    github: 'https://github.com/jahidbappi/kiln-ml',
+    live: 'https://kiln-ml.vercel.app',
+    image: '/assets/projects/kiln.png',
+    imageAlt: 'Kiln ML benchmark leaderboards dashboard',
+  },
+  {
     slug: 'iris',
     name: 'Iris',
     category: 'ai',
-    problem: 'Developers needed a production-grade multimodal AI studio combining voice and vision without cloud-only lock-in.',
-    solution:
-      'Shipped a real-time voice+vision AI studio with Next.js, Web Speech API, and local Ollama models (LLaVA, llama3.1).',
-    impact: 'Live multimodal product at iris-puce.vercel.app with local OSS inference path.',
+    problem: 'Trying voice and vision AI together usually needs a cloud-only setup.',
+    solution: 'Personal project: a real-time voice and vision AI studio with Next.js, the Web Speech API and local Ollama models.',
+    impact: 'Live at iris-puce.vercel.app.',
     tech: ['Next.js', 'TypeScript', 'Ollama'],
     github: 'https://github.com/jahidbappi/iris',
     live: 'https://iris-puce.vercel.app',
     image: '/assets/projects/kiln.png',
     imageAlt: 'Iris multimodal AI studio',
-  },
-  {
-    slug: 'mosaic-rag',
-    name: 'Mosaic RAG',
-    category: 'ai',
-    problem: 'RAG systems are hard to compare fairly without rigorous retrieval benchmarks on public datasets.',
-    solution:
-      'Built a multimodal RAG evaluation harness with hybrid retrieval ablations and published SciFact benchmark results.',
-    impact: '76.7% hybrid MRR vs 73.5% BM25 baseline on SciFact (MiniLM, n=50).',
-    tech: ['Python', 'BGE/MiniLM', 'Next.js'],
-    github: 'https://github.com/jahidbappi/mosaic-rag',
-    live: 'https://mosaic-rag.vercel.app',
-    image: '/assets/projects/kiln.png',
-    imageAlt: 'Mosaic RAG benchmark harness',
-  },
-  {
-    slug: 'vibeflow',
-    name: 'VibeFlow',
-    category: 'web',
-    problem:
-      'Independent software creators needed a polished storefront without building commerce infrastructure from scratch.',
-    solution:
-      'Designed and shipped a full-stack software marketplace — React frontend, Node.js API, catalog management, and Vercel deployment pipeline.',
-    impact: 'Live production platform serving real users with modern UX and deploy-ready architecture.',
-    tech: ['React', 'Node.js', 'JavaScript', 'Vercel'],
-    github: 'https://github.com/jahidbappi/VibeFlow',
-    live: 'https://vibeflow.tech',
-    image: '/assets/projects/vibeflow.png',
-    imageAlt: 'VibeFlow on-demand creative and dev service landing page',
-  },
-  {
-    slug: 'code-reviewer-ai',
-    name: 'code-reviewer-ai',
-    category: 'ai',
-    problem: 'Developers waste cycles on repetitive code review feedback across languages and style guides.',
-    solution: 'Built an AI-powered review tool — paste code, select language, receive structured instant feedback.',
-    impact: 'Reduced review turnaround from hours to seconds for common patterns and style issues.',
-    tech: ['TypeScript', 'AI', 'React'],
-    github: 'https://github.com/jahidbappi/code-reviewer-ai',
-    image: '/assets/projects/code-reviewer.jpg',
-    imageAlt: 'AI code review tool interface',
-  },
-  {
-    slug: 'identifier-tester',
-    name: 'Identifier Length Tester',
-    category: 'web',
-    problem: 'Teams hit silent failures when identifier names exceed compiler or database limits.',
-    solution: 'Created a React utility to test identifier length limits across compilers and databases in one place.',
-    impact: 'Prevents naming collisions and migration bugs before they reach production schemas.',
-    tech: ['React', 'JavaScript'],
-    github: 'https://github.com/jahidbappi/Identifier-Length-Limit-Tester',
-    image: '/assets/projects/identifier.jpg',
-    imageAlt: 'Identifier length testing tool',
-  },
-  {
-    slug: 'smart-relief',
-    name: 'Smart Relief BD',
-    category: 'web',
-    problem: 'Disaster response teams lacked a unified platform to coordinate relief resources during crises.',
-    solution: 'Architected a full-stack relief management platform with resource tracking and role-based workflows.',
-    impact: 'End-to-end system designed for real-world disaster coordination scenarios.',
-    tech: ['Full-Stack', 'Web App', 'MySQL'],
-    github: 'https://github.com/jahidbappi/Smart_Relief_BD',
-    image: '/assets/projects/smart-relief.jpg',
-    imageAlt: 'Smart Relief BD platform',
-  },
-  {
-    slug: 'mobile-portfolio',
-    name: 'Android Product Suite',
-    category: 'mobile',
-    problem: 'Businesses needed native Android apps and games with ordering, PDF generation, and privacy-first offline flows.',
-    solution: 'Shipped 50+ production apps and games across business services and utilities on Google Play.',
-    impact: '50+ live apps and games on Google Play — barber booking, real estate, legal services, wholesale, and casual games.',
-    tech: ['React Native', 'Expo', 'Google Play'],
-    live: 'https://play.google.com/store/apps/details?id=com.primepicktradersltd.primepicktraders',
-    image: '/assets/projects/mobile-suite.jpg',
-    imageAlt: 'Android apps and games on Google Play',
   },
 ];
 
@@ -271,51 +285,57 @@ export const mobileGroups = [
 /** Featured apps shown in the Mobile Apps section. */
 export const mobileAppCount = mobileGroups.reduce((sum, group) => sum + group.projects.length, 0);
 
-/** Total live Play Store apps (user-facing copy). */
-export const playStoreAppCount = 50;
+/** Total live Play Store apps and games (matches the CV). */
+export const playStoreAppCount = 100;
 
 export const timeline = [
   {
-    year: '2026 — Present',
+    year: 'Jun 2026 — Present',
     type: 'work',
-    title: 'Full-Stack Developer · VibeFlow',
-    description: 'Shipped a production software-selling platform — React, Node.js, live on Vercel.',
-    tags: ['React', 'Node.js', 'Vercel'],
+    title: 'Lead Developer · Vibeflow Tech',
+    description:
+      'Co-developed AgentDeck, a workspace for managing AI coding agents, and presented it at the Bangladesh AI Business Summit 2026. Built responsive React interfaces and Node.js APIs for software listings and catalog management.',
+    tags: ['React', 'Node.js', 'AI agents'],
   },
   {
-    year: '2025',
-    type: 'project',
-    title: 'AI Tools · code-reviewer-ai',
-    description: 'Built AI-powered code review with multi-language support and instant feedback.',
-    tags: ['TypeScript', 'AI'],
-  },
-  {
-    year: '2025',
-    type: 'education',
-    title: 'University · Web Technologies Lead',
-    description: 'Led final-term full-stack PHP group project with modern frontend practices.',
-    tags: ['PHP', 'MySQL', 'Team Lead'],
-  },
-  {
-    year: '2024 — Present',
+    year: 'Jul 2026 — Present',
     type: 'work',
     title: 'Web Developer · Client Projects',
-    description: 'Delivered responsive business websites — performance-first, accessible, production-ready.',
-    tags: ['JavaScript', 'UI/UX'],
+    description:
+      "Contribute to Dhaka Wholesale's Next.js storefront and NestJS API (search, categories, product pages, cart). Maintain MotoHub BD's website and deploy production updates on Vercel.",
+    tags: ['Next.js', 'NestJS', 'Vercel'],
   },
   {
-    year: '2023 — 2024',
+    year: '2026',
+    type: 'research',
+    title: 'Co-author · ICRPSET 2026',
+    description:
+      'A Leakage-Aware Two-Stage Framework for Temporal and Graph-Based Credit Card Fraud Detection, accepted at ICRPSET 2026, University of Rajshahi. My contribution: model selection and methodology.',
+    tags: ['LightGBM', 'XGBoost', 'Research'],
+  },
+  {
+    year: 'Jul 2025 — Present',
+    type: 'work',
+    title: 'Mobile App & Game Developer',
+    description:
+      'Developed and maintain 100+ Android apps and games. I test and upload releases to Google Play with my team, build React Native and Expo apps (including work for a UK-based startup), and develop iOS games.',
+    tags: ['React Native', 'Expo', 'Google Play', 'iOS'],
+  },
+  {
+    year: '2023 — Present',
     type: 'education',
-    title: 'Computer Science Foundations',
-    description: 'Deepened expertise in algorithms, databases, and software engineering principles.',
-    tags: ['Python', 'C++', 'SQL'],
+    title: 'B.Sc. CSE · AIUB',
+    description:
+      'Computer Science and Engineering at American International University-Bangladesh. Coursework complete; expected graduation Spring 2027.',
+    tags: ['Algorithms', 'Databases', 'Software Engineering'],
   },
   {
-    year: 'Now',
-    type: 'goal',
-    title: 'Current goals',
-    description: 'PyTorch depth, AWS certification path, and microservices architecture at scale.',
-    tags: ['PyTorch', 'AWS', 'Microservices'],
+    year: '2015 — 2018',
+    type: 'activity',
+    title: 'Activities',
+    description:
+      'Upazila Scout Leader (2015), Red Cross Hygiene Awareness Volunteer (2015) and BdJSO Winner (2018).',
+    tags: ['Leadership', 'Volunteering'],
   },
 ];
 

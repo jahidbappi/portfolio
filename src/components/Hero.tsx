@@ -45,7 +45,7 @@ export function Hero({ stats }: { stats: HeroGitHubStats }) {
             </motion.p>
 
             <motion.h1 variants={fadeUp} transition={transition} className="display-xl max-w-[15ch]">
-              Where ideas meet production.
+              Interfaces people use. Code that ships.
             </motion.h1>
 
             <motion.div variants={fadeUp} transition={transition} className="mt-6 lg:hidden">
@@ -96,7 +96,7 @@ export function Hero({ stats }: { stats: HeroGitHubStats }) {
           {[
             { value: stats.repos, label: 'GitHub repositories' },
             { value: `${playStoreAppCount}+`, label: 'Apps & games on Google Play' },
-            { value: site.focus[0], label: 'Current focus' },
+            { value: 'ICRPSET 2026', label: 'Research paper accepted' },
           ].map((item) => (
             <div key={item.label} className="bg-surface px-4 py-4 md:px-5">
               <p className="text-[1.625rem] font-semibold tracking-[-0.03em] text-ink">{item.value}</p>

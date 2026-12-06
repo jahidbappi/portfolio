@@ -4,23 +4,25 @@ import { GeistSans } from 'geist/font/sans';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Jahid Bappi — Full Stack Software Developer',
+  title: 'Md. Jahidul Islam (Jahid Bappi) — Full-Stack Developer',
   description:
-    'Md. Jahidul Islam builds production web apps, AI tools, and 50+ Android apps and games on Google Play. Full-stack engineer specializing in React, Node.js, and system design.',
+    'Md. Jahidul Islam is a full-stack developer and Lead Developer at Vibeflow Tech. React, Next.js and Node.js on the web, 100+ Android apps and games on Google Play, and a fraud-detection paper accepted at ICRPSET 2026.',
   metadataBase: new URL('https://jahidbappi.vercel.app'),
   openGraph: {
-    title: 'Jahid Bappi — Full Stack Software Developer',
+    title: 'Md. Jahidul Islam (Jahid Bappi) — Full-Stack Developer',
     description:
-      'Production web apps, AI tools, and 50+ Android apps and games shipped on Google Play.',
+      'Lead Developer at Vibeflow Tech. Web apps, AgentDeck, and 100+ Android apps and games on Google Play.',
     url: 'https://jahidbappi.vercel.app',
     siteName: 'Jahid Bappi',
     locale: 'en_US',
     type: 'website',
+    images: [{ url: '/assets/profile.jpg', width: 800, height: 800, alt: 'Md. Jahidul Islam' }],
   },
   twitter: {
-    card: 'summary_large_image',
-    title: 'Jahid Bappi — Full Stack Software Developer',
-    description: 'Production web apps, AI tools, and 50+ Android apps and games on Google Play.',
+    card: 'summary',
+    title: 'Md. Jahidul Islam (Jahid Bappi) — Full-Stack Developer',
+    description: 'Lead Developer at Vibeflow Tech. Web apps, AgentDeck, and 100+ Android apps and games on Google Play.',
+    images: ['/assets/profile.jpg'],
   },
   robots: { index: true, follow: true },
 };

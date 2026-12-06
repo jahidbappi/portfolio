@@ -1,7 +1,7 @@
 import { certifications, site } from './data';
 
 export const resumeMeta = {
-  fileName: 'Jahid_Bappi_Resume.pdf',
+  fileName: 'Md_Jahidul_Islam_CV.pdf',
   portfolioUrl: 'https://jahidbappi.vercel.app',
 };
 
@@ -32,12 +32,12 @@ export type ResumeEducation = {
 };
 
 export const resumeSummary =
-  'AI engineer and full-stack developer based in Bangladesh with production experience shipping web platforms, multimodal AI applications, and 50+ Android apps and games on Google Play. Built Iris (real-time voice+vision AI studio), Mosaic RAG (benchmarked retrieval evaluation), and Kiln (unified ML/CV benchmark platform). Strengths in React, Next.js, Node.js, Python, and practical LLM/RAG integrations from prototype to Vercel deployment.';
+  'I build responsive React interfaces and Node.js APIs for web applications. I am seeking a full-stack software engineering role where I can develop accessible features, test them thoroughly and maintain them after release.';
 
 export const resumeContact = {
   name: site.fullName,
   displayName: site.name,
-  title: 'Full Stack Software Developer',
+  title: 'Full-Stack Developer',
   email: site.social.email,
   github: site.social.github.replace('https://', ''),
   linkedin: site.social.linkedin.replace('https://', ''),
@@ -45,153 +45,119 @@ export const resumeContact = {
   portfolio: resumeMeta.portfolioUrl.replace('https://', ''),
 };
 
+export type ResumeResearch = {
+  title: string;
+  role: string;
+  venue: string;
+  detail: string;
+  link?: string;
+};
+
+export const resumeResearch: ResumeResearch[] = [
+  {
+    title: 'A Leakage-Aware Two-Stage Framework for Temporal and Graph-Based Credit Card Fraud Detection',
+    role: 'Co-author',
+    venue: 'Accepted at ICRPSET 2026, University of Rajshahi, Bangladesh',
+    detail: 'LightGBM/XGBoost cascade evaluated chronologically on 555,719 held-out test transactions.',
+    link: 'https://github.com/jahidbappi/leakage-aware-credit-card-fraud-detection',
+  },
+];
+
 /** Strict reverse-chronological: newest role first. */
 export const resumeExperience: ResumeExperience[] = [
   {
-    role: 'AI Engineer',
-    organization: 'Independent',
-    period: 'Jun 2026 – Present',
+    role: 'Lead Developer',
+    organization: 'Vibeflow Tech',
+    period: 'June 2026 – Present',
     bullets: [
-      'Architected Iris, a real-time multimodal voice-and-vision AI studio deployed at iris-puce.vercel.app using Next.js, TypeScript, and Ollama (LLaVA, llama3.1).',
-      'Built Mosaic RAG, a multimodal retrieval engine achieving 76.7% hybrid MRR on SciFact benchmarks vs. 73.5% BM25 baseline.',
-      'Integrated Web Speech API, local OSS models, and Vercel production pipelines for live AI demos.',
-      'Published open-source repos with documented benchmarks and deployment guides on GitHub.',
-    ],
-  },
-  {
-    role: 'Full-Stack Developer',
-    organization: 'VibeFlow',
-    period: 'Apr 2026 – Present',
-    bullets: [
-      'Designed and deployed a production software marketplace serving users at vibeflow.tech.',
-      'Built React frontend, Node.js API, product catalog management, and Vercel CI/CD pipeline.',
-      'Delivered maintainable full-stack architecture with modern UX and deploy-ready infrastructure.',
-    ],
-  },
-  {
-    role: 'Web Technologies Project Lead',
-    organization: 'University Group Project (Group 08)',
-    period: 'May 2026',
-    bullets: [
-      'Led a team delivering a full-stack project-management platform with auth, workspaces, and Kanban boards.',
-      'Merged three sprint deliverables into a unified PHP/MySQL application with shared session architecture.',
-      'Coordinated frontend practices, code reviews, and final integration across Task 1–3 modules.',
+      'Software solutions startup developing web, mobile and AI products.',
+      'Co-developed AgentDeck, a workspace for managing AI coding agents.',
+      'Built responsive React interfaces and Node.js APIs for software listings and catalog management.',
     ],
   },
   {
     role: 'Web Developer',
-    organization: 'Freelance / Client Projects',
-    period: '2024 – Present',
+    organization: 'Client Projects',
+    period: 'July 2026 – Present',
     bullets: [
-      'Delivered responsive, performance-optimized business websites for multiple clients.',
-      'Implemented accessible front-end patterns and production-ready deployment workflows on Vercel.',
-      'Built custom React utilities including an identifier-length validator for cross-language schema safety.',
+      "Contribute to Dhaka Wholesale's e-commerce platform.",
+      "Maintain MotoHub BD's website and deploy production updates on Vercel.",
     ],
   },
   {
-    role: 'Android Developer',
-    organization: 'Independent',
-    period: '2023 – Present',
+    role: 'Mobile App & Game Developer',
+    organization: 'Google Play',
+    period: 'July 2025 – Present',
     bullets: [
-      'Published 50+ production Android apps and games on Google Play across business and utilities.',
-      'Built React Native and Expo apps with privacy-first, offline-first architecture for booking, real estate, wholesale, and legal services.',
-      'Managed Play Store releases, client branding, and production maintenance for international business clients.',
+      'Developed and maintain 100+ Android apps and games. Test and upload releases to Google Play with my team and use a shared Excel tracker to keep everyone updated on development progress.',
+      'Build React Native and Expo applications, including work for a UK-based startup.',
+      'Develop iOS games.',
     ],
   },
 ];
 
-/** Reverse-chronological by recency of active development. */
 export const resumeProjects: ResumeProject[] = [
   {
-    name: 'Kiln',
-    tech: 'Python, scikit-learn, Keras, YOLO, Next.js',
+    name: 'SMS Spam Classification',
+    tech: 'Natural Language Processing',
     bullets: [
-      'Unified ML/CV benchmark platform — 20+ models across 4 tracks with reproducible CLI and live leaderboards.',
-      'CNN achieves ~90–92% on Fashion-MNIST vs ~82–85% flatten+RF; YOLOv8s reaches 65.8% mAP@50 on Hard Hat detection.',
+      'Compared 14 model configurations in a team study using text features and word embeddings, with macro-F1 evaluation.',
     ],
-    link: 'https://kiln-ml.vercel.app',
+    link: 'https://github.com/jahidbappi/sms-spam-classification',
   },
   {
-    name: 'Iris',
-    tech: 'Next.js, TypeScript, Ollama, Web Speech API',
-    bullets: [
-      'Real-time multimodal AI studio combining voice input and vision analysis with local OSS model support.',
-    ],
-    link: 'https://iris-puce.vercel.app',
+    name: 'TalentBridge Selenium Test Automation',
+    tech: 'Software Quality and Testing',
+    bullets: ['Automated 15 job portal test cases with Python/Selenium; documented a reproducible search defect.'],
   },
   {
-    name: 'Mosaic RAG',
-    tech: 'Python, BGE/MiniLM, Next.js',
-    bullets: [
-      'Multimodal RAG evaluation harness with published SciFact hybrid-retrieval benchmarks (76.7% MRR).',
-    ],
-    link: 'https://mosaic-rag.vercel.app',
-  },
-  {
-    name: 'VibeFlow',
-    tech: 'React, Node.js, JavaScript, Vercel',
-    bullets: [
-      'Full-stack software marketplace with catalog management and live production deployment.',
-    ],
-    link: 'https://vibeflow.tech',
-  },
-  {
-    name: 'code-reviewer-ai',
-    tech: 'TypeScript, React, AI',
-    bullets: [
-      'AI-powered code review tool with multi-language support, delivering structured feedback in seconds.',
-    ],
-    link: 'https://github.com/jahidbappi/code-reviewer-ai',
-  },
-  {
-    name: 'Smart Relief BD',
-    tech: 'Full-Stack, PHP, MySQL',
-    bullets: [
-      'Disaster relief management platform with resource tracking and role-based coordination workflows.',
-    ],
-    link: 'https://github.com/jahidbappi/Smart_Relief_BD',
+    name: 'Project Management Web Application',
+    tech: 'Web Technologies',
+    bullets: ['Contributed to a PHP/MySQL team app with authentication, workspaces and a Kanban board.'],
+    link: 'https://github.com/jahidbappi/Web-Technologies-Project_Group-08',
   },
 ];
 
 export const resumeSkills: ResumeSkillGroup[] = [
   {
-    label: 'Languages',
-    skills: ['Python', 'TypeScript', 'JavaScript', 'Java', 'Kotlin', 'PHP', 'C++', 'SQL'],
+    label: 'UI Development',
+    skills: ['Responsive interfaces', 'accessibility', 'usability', 'web and mobile layouts'],
   },
   {
-    label: 'Frameworks',
-    skills: ['React', 'Next.js', 'Node.js', 'Django', 'Flask', 'Tailwind CSS'],
-  },
-  {
-    label: 'AI / ML',
-    skills: ['RAG', 'LLM integrations', 'PyTorch', 'TensorFlow', 'scikit-learn', 'Ollama', 'Pandas', 'NumPy'],
-  },
-  {
-    label: 'Databases',
-    skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'Oracle'],
-  },
-  {
-    label: 'Cloud & Tools',
-    skills: ['AWS', 'Vercel', 'Docker', 'Git', 'Android Studio', 'Postman'],
+    label: 'Web & Backend',
+    skills: ['React', 'Next.js', 'Vite', 'JavaScript', 'TypeScript', 'C#', 'HTML5', 'CSS3', 'Tailwind CSS', 'Node.js', 'Express.js', 'NestJS', 'REST APIs', 'Supabase', 'MySQL'],
   },
   {
     label: 'Mobile',
-    skills: ['Android', 'React Native', 'Expo', 'Google Play', 'Offline-first', 'Privacy-first UX'],
+    skills: ['React Native', 'Expo', 'Android', 'iOS', 'Google Play Console'],
+  },
+  {
+    label: 'AI & Data',
+    skills: ['LLMs', 'neural network fundamentals', 'Python', 'NumPy', 'pandas', 'scikit-learn', 'XGBoost'],
+  },
+  {
+    label: 'Testing & Tools',
+    skills: ['Automated UI testing (Python, Selenium)', 'GitHub', 'Vercel', 'Microsoft Excel', 'Odoo', 'Trello'],
+  },
+  {
+    label: 'English',
+    skills: ['Strong written and spoken communication'],
   },
 ];
 
-/** Reverse-chronological: most recent education first. */
 export const resumeEducation: ResumeEducation[] = [
   {
-    program: 'Bachelor of Science in Computer Science & Engineering (B.Sc. CSE)',
+    program: 'Bachelor of Science in Computer Science and Engineering',
     institution: 'American International University-Bangladesh (AIUB)',
     period: '2023 – Present',
-    bullets: [
-      'Coursework in algorithms, data structures, software engineering, and relational database systems (Oracle SQL, MySQL, PostgreSQL).',
-      'Applied full-stack web development, AI/ML foundations (Python, PyTorch, TensorFlow), and cloud tooling (AWS, Docker, Vercel) across academic and project work.',
-      'Project lead, Group 08 — delivered a full-stack PHP/MySQL Web Technologies capstone with authentication, workspaces, and Kanban boards.',
-    ],
+    bullets: ['Expected graduation: Spring 2027'],
   },
+];
+
+export const resumeActivities = [
+  'Upazila Scout Leader (2015)',
+  'Red Cross Hygiene Awareness Volunteer (2015)',
+  'BdJSO Winner (2018)',
 ];
 
 /** Reverse-chronological by year; undated certs follow dated entries. */
