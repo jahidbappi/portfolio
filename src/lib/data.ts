@@ -273,14 +273,6 @@ export const mobileGroups = [
       { name: 'Solvify', play: 'https://play.google.com/store/apps/details?id=com.hhsolutionsltd.solvofy' },
     ],
   },
-  {
-    id: 'utility',
-    label: 'Utilities',
-    projects: [
-      { name: 'Antivirus Spark', play: 'https://play.google.com/store/apps/details?id=com.avsparklabs.mobile.sec' },
-      { name: 'Hypno Clock', play: 'https://play.google.com/store/apps/details?id=com.app.hypnoclock' },
-    ],
-  },
 ];
 
 /** Featured apps shown in the Mobile Apps section. */
