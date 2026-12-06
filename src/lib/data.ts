@@ -7,7 +7,8 @@ export const site = {
     'Lead Developer at Vibeflow Tech. I build responsive React interfaces and Node.js APIs, and with my team I maintain 100+ Android apps and games on Google Play.',
   githubUsername: 'jahidbappi',
   profileImage: '/assets/profile.jpg',
-  resumeUrl: '/resume',
+  /** "View resume" opens the public Google Drive folder with the current CV. */
+  resumeUrl: 'https://drive.google.com/drive/folders/1LGju9LXFnyOCrsplIF7iKeym8g0L4aWG',
   social: {
     github: 'https://github.com/jahidbappi',
     linkedin: 'https://linkedin.com/in/jahidbappi',
